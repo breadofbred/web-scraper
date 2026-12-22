@@ -2,7 +2,7 @@
 
 A Python script that crawls a whole website, collects its pages and images, and sorts every word it finds. Written as the final project for a Python scripting course. The target is [Books to Scrape](https://books.toscrape.com/), a made-up bookstore that exists for scraping practice.
 
-Write-up: https://oaklyherrington.wahoo-bonytongue.ts.net/projects/web-scraper.html
+Write-up: https://oaklyherrington.com/projects/web-scraper.html
 
 ## What it reports
 
